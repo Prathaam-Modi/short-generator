@@ -1,9 +1,9 @@
 # LEARNINGS-START
-# DAILY SHORT RULE (overrides step 0 of the daily routine): one Short MUST go out every day. The "public video in the last 20 hours" check counts ONLY Shorts (duration under 60 s or title ending #shorts). Long videos (e.g. UPI explainer) NEVER block the daily Short. Still never more than one Short per run/day.
-# Reviewed 2026-11-15. 8 mature Shorts (median ~37 views, range 22 to 158): too early, NO findings. UPI LONG 7 views (8 days, 32 pct viewed, avg 2 min); bank-gap LONG 1 view (new).
-# Early numbers only: remittances 158 (38 pct), crore 87, Rs500 note 43; weakest Infosys 22. Maruti 800 Short held viewers best (61 pct) but only 28 views.
-# Amul Short exists (re-uploaded as nZ_BQOm28BY, 27 views); old id EtHZ91Mguo0 is gone. Education-only disclaimer present on all 12 videos checked.
-# Comments: none public (analytics shows 1 on UPI LONG, not visible). No corrections, no stock/fund advice requests. UPI LONG thumbnail was not set; bank-gap LONG has a custom one.
+# DAILY SHORT RULE (overrides step 0 of the daily routine): one Short MUST go out every day. The 'public video in the last 20 hours' check counts ONLY Shorts (duration under 60 s or title ending #shorts). Long videos NEVER block the daily Short. Still never more than one Short per run/day.
+# Reviewed 2026-11-29. 16 mature Shorts (median 31 views, 29 pct viewed): HINT band, views too low to learn from. 2 mature LONG (UPI 10, bank gap 6, avg 21 pct): NO findings.
+# HINT (n=2): curiosity-gap titles ('Which Country Gets the Most Money From Abroad?' 158, 'What India Sells Abroad Without a Ship' 152) lead; Maruti 800 holds viewers best (61 pct). Try more 'Which/What' question titles.
+# No Shorts went out 11-20 to 11-26 (gap). Imports LONG (Bip7ugrS96k, 11-28) is not in the log. Stale ids: software exports is YsAP0BX9byE, Amul is nZ_BQOm28BY.
+# Disclaimer present on all 21 videos checked. Comments: none public. No factual corrections, no stock/fund advice requests.
 # LEARNINGS-END
 # RUPEE ROOTS: channel rules, topics, style lock (read by every Rupee Roots task)
 # Channel: Rupee Roots, @rupeerootsin, YouTube channel UCUnkyOFdEQw97nmgZWOHHlw. Zapier YouTube connection id 0221b7ca-c393-80dc-80d1-b671c7c274b2 (ONLY this one; never upload to the Silicon Empire or Dimo connections).

@@ -1,10 +1,9 @@
 # LEARNINGS-START
-# Reviewed 2026-11-15. 21 mature Shorts: HINTS only (10-24 band). 2 mature LONG (rocket 31 views, GPS 4): too early, NO long findings.
-# Short median 1128 views, median avg viewed 58 pct. HINT: everyday 'Why do you/we...' body and tech questions (fingers, brain freeze, tickle, stomach) do best (1100-2000 views).
-# HINT: lowest mature Shorts: teasers (346, 631; third teaser 1006), DART 400, Forssmann 'He Put A Tube...' 294, Voyager 299. 'He ...' person-story titles may trail 'Why...' questions (Phineas 287 young).
-# Body Facts tagged vs untagged: medians 999 vs 1136, no difference. Teasers did not visibly lift LONG views (rocket 26 to 31 in a week).
-# LONG: avg view 87s (21 pct) rocket, 91s (23 pct) Moon; viewers leave in the first minute. Next LONG: stronger first 30s, shorter intro, chapter payoff earlier.
-# Comments: about 9 total, no factual corrections, no repeated theme. One viewer thinks foot-asleep is blood flow (video says nerve compression, matches MedlinePlus).
+# Reviewed 2026-11-29. 37 mature Shorts (median 999 views, 57 pct viewed). 5 mature LONG (battery 100 views, others 5-41): too early, NO long findings.
+# WORKING RULE (post-hoc grouping, re-test): everyday body/tech/word-origin 'Why do you/we...' Shorts median 1128 (n=26) vs space-event, person-story and teaser Shorts median 359 (n=11). Prefer the first kind; at most 1 in 4 Shorts of the second kind.
+# HINT: 5 teasers median 489 vs 999 for others; Body Facts tag vs untagged no difference (1002 vs 987).
+# LONG: battery curve loses 42 pct of viewers by 30 s, then flat 26-28 pct to the end. Open with the payoff question in the first 15 s, no intro. Baseline avg view 29 pct.
+# Comments: 11 total, no repeated theme, no factual corrections (foot-asleep 'blood flow' commenter is wrong). Style remarks ignored per style lock.
 # LEARNINGS-END
 # TOPIC GUIDANCE (set by the owner, applies to Silicon Empire Shorts and long videos): scenario topics are welcome in addition to explainers and facts: "What if...?", "What would happen if...?", "Imagine this happened" and "Imagine this never happened" (science, space, body, tech, nature, history, economics).
 # Rules for scenario topics: ground them in real research (physics, biology, documented history, published models or expert estimates) from pages you actually opened; say clearly that it is a thought experiment and name whose estimates you use; no invented numbers, no conspiracy or fringe claims, no politics, no real tragedies with victims, no blaming real people; for "imagine it never happened" history keep to documented technology, science and economics, never real-person speculation.
