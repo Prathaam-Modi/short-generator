@@ -1,9 +1,8 @@
 # LEARNINGS-START
 # DAILY SHORT RULE (overrides step 0 of the daily routine): one Short MUST go out every day. The 'public video in the last 20 hours' check counts ONLY Shorts (duration under 60 s or title ending #shorts). Long videos NEVER block the daily Short. Still never more than one Short per run/day.
-# Reviewed 2026-11-29. 16 mature Shorts (median 31 views, 29 pct viewed): HINT band, views too low to learn from. 2 mature LONG (UPI 10, bank gap 6, avg 21 pct): NO findings.
-# HINT (n=2): curiosity-gap titles ('Which Country Gets the Most Money From Abroad?' 158, 'What India Sells Abroad Without a Ship' 152) lead; Maruti 800 holds viewers best (61 pct). Try more 'Which/What' question titles.
-# No Shorts went out 11-20 to 11-26 (gap). Imports LONG (Bip7ugrS96k, 11-28) is not in the log. Stale ids: software exports is YsAP0BX9byE, Amul is nZ_BQOm28BY.
-# Disclaimer present on all 21 videos checked. Comments: none public. No factual corrections, no stock/fund advice requests.
+# Reviewed 2026-12-06. About 23 mature Shorts (median about 30 views, about 30 pct viewed): HINT band, views too low to learn from. 3 mature LONG (UPI 11, bank gap 6, imports 2): NO findings.
+# HINT: 'Which/Who/What' question titles lead again: generic medicines (153), milk (76), glue (38); retention best on Maruti 800 (61 pct). Keep question-gap titles.
+# Disclaimer present on all 29 videos checked. Comments: none. No factual corrections, no stock/fund advice requests.
 # LEARNINGS-END
 # RUPEE ROOTS: channel rules, topics, style lock (read by every Rupee Roots task)
 # Channel: Rupee Roots, @rupeerootsin, YouTube channel UCUnkyOFdEQw97nmgZWOHHlw. Zapier YouTube connection id 0221b7ca-c393-80dc-80d1-b671c7c274b2 (ONLY this one; never upload to the Silicon Empire or Dimo connections).

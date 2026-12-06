@@ -1,9 +1,9 @@
 # LEARNINGS-START
-# Reviewed 2026-11-29. 37 mature Shorts (median 999 views, 57 pct viewed). 5 mature LONG (battery 100 views, others 5-41): too early, NO long findings.
-# WORKING RULE (post-hoc grouping, re-test): everyday body/tech/word-origin 'Why do you/we...' Shorts median 1128 (n=26) vs space-event, person-story and teaser Shorts median 359 (n=11). Prefer the first kind; at most 1 in 4 Shorts of the second kind.
-# HINT: 5 teasers median 489 vs 999 for others; Body Facts tag vs untagged no difference (1002 vs 987).
-# LONG: battery curve loses 42 pct of viewers by 30 s, then flat 26-28 pct to the end. Open with the payoff question in the first 15 s, no intro. Baseline avg view 29 pct.
-# Comments: 11 total, no repeated theme, no factual corrections (foot-asleep 'blood flow' commenter is wrong). Style remarks ignored per style lock.
+# Reviewed 2026-12-06. 46 mature Shorts (median 1008 views, 59 pct viewed). 6 mature LONG (views 100/41/35/20/9/5, battery best): too early, NO long findings.
+# WORKING RULE (post-hoc grouping, still holds): everyday body/tech/word-origin 'Why do you/we...' Shorts beat space-event, person-story and teaser Shorts. Prefer the first kind; at most 1 in 4 of the second kind.
+# HINT: 6 teaser Shorts median 505 views vs 1085 for others (n=20 untagged). Body Facts tag vs untagged: views equal (1053 vs 1085), tagged retention higher (67 vs 59 pct, n=20 each, under 2x).
+# LONG: curves lose 40+ pct by 30 s on battery; keep the payoff question in the first 15 s. Tin video avg view 442 s (100 pct) but only 9 views: topic demand is the limit, not length.
+# Comments (13 in 30 days): no repeated theme, no factual correction. 'Claude style/AI' remarks x3 are style, ignored per style lock.
 # LEARNINGS-END
 # TOPIC GUIDANCE (set by the owner, applies to Silicon Empire Shorts and long videos): scenario topics are welcome in addition to explainers and facts: "What if...?", "What would happen if...?", "Imagine this happened" and "Imagine this never happened" (science, space, body, tech, nature, history, economics).
 # Rules for scenario topics: ground them in real research (physics, biology, documented history, published models or expert estimates) from pages you actually opened; say clearly that it is a thought experiment and name whose estimates you use; no invented numbers, no conspiracy or fringe claims, no politics, no real tragedies with victims, no blaming real people; for "imagine it never happened" history keep to documented technology, science and economics, never real-person speculation.
