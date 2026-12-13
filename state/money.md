@@ -1,8 +1,10 @@
 # LEARNINGS-START
 # DAILY SHORT RULE (overrides step 0 of the daily routine): one Short MUST go out every day. The 'public video in the last 20 hours' check counts ONLY Shorts (duration under 60 s or title ending #shorts). Long videos NEVER block the daily Short. Still never more than one Short per run/day.
-# Reviewed 2026-12-06. About 23 mature Shorts (median about 30 views, about 30 pct viewed): HINT band, views too low to learn from. 3 mature LONG (UPI 11, bank gap 6, imports 2): NO findings.
-# HINT: 'Which/Who/What' question titles lead again: generic medicines (153), milk (76), glue (38); retention best on Maruti 800 (61 pct). Keep question-gap titles.
-# Disclaimer present on all 29 videos checked. Comments: none. No factual corrections, no stock/fund advice requests.
+# Reviewed 2026-12-13. 27 mature Shorts (median 33 views), 3 mature LONG (12/7/1): HINT band for Shorts, NO long findings. Views are tiny, learn little yet.
+# HINT: 'Which/Who' question titles median 59 (n=8) vs 29 (n=19) for others, under the 70 pct rule; best: Indian coin cost 189, generic medicines 188, money from abroad 158.
+# Weakest: credit report free 7, oil imports 11, RBI repo/EMI 19: policy/how-it-works titles do worst. Newest long (trade gap) too young.
+# Disclaimer present on all 34 videos checked. Comments: none. No factual corrections, no stock/fund advice requests.
+# LEARNINGS-END
 # LEARNINGS-END
 # RUPEE ROOTS: channel rules, topics, style lock (read by every Rupee Roots task)
 # Channel: Rupee Roots, @rupeerootsin, YouTube channel UCUnkyOFdEQw97nmgZWOHHlw. Zapier YouTube connection id 0221b7ca-c393-80dc-80d1-b671c7c274b2 (ONLY this one; never upload to the Silicon Empire or Dimo connections).
