@@ -1,8 +1,8 @@
 # LEARNINGS-START
-# Reviewed 2026-12-13. 16 mature music Shorts (median 803 views, was about 700): HINT band only.
-# HINT: gear and music-history stories lead (turntable 1326, 440 Hz 1306, muddy mix 1169, gain staging 1160, DJ phrasing 1159); weakest: sidechain 205, EQ cut vs boost 149, techno name 234, mix vs reference 238.
-# Own-music CTA Shorts median about 1011 to 1306 vs others: too few per group to claim. Newest two (gated reverb 1210, club mix 1472) are young but above median.
-# Comments: 'AI slop' x1, 'could you play it in the video' x1 (DX7 preset). No repeated theme, no corrections.
+# Reviewed 2026-12-20. 20 mature music Shorts (median 803 views): HINT band only. No Short posted since Dec 16.
+# HINT: club/gear stories lead (mix sounds huge until a club 1474, turntable 1326, 440 Hz 1311, 80s drum 1255); pure how-to lessons trail (sidechain 207, EQ cut 149, techno name 234, reference mix 238).
+# Own-music CTA: too few per group to claim anything.
+# Comments: 'AI slop' x1, 'could you play it' x1 (needs own audio, not allowed). No repeated theme, no corrections.
 # LEARNINGS-END
 # TOPIC GUIDANCE (owner, music channel): extra categories welcome besides the existing rotation: (1) "What happens if..." for producers (boost the kick 6 dB, master to 0 dB, skip the high-pass filter); (2) producer myths vs facts (true or false with the reason); (3) "Why does this feel like that?" music psychology and theory (minor chords, build-ups, four-on-the-floor); (4) gear and culture stories (e.g. how the 808 flopped before it became iconic); (5) 60-second sound-design recipes, one sound per Short, steps a viewer can follow in any DAW; (6) DJ habits, one common mistake and its fix; (7) a recurring numbered series such as "Producer Tip #N" when it fits.
 # Never use topics that need the owner's own audio or stems (no before/after of his tracks); explain with props, diagrams and sticker text only. Pick the idea with the best chance of a click and of being pushed (a real question people wonder about, a curiosity gap in the title, a surprising answer), never at the cost of accuracy. Keep the Cassette style and the fact/lesson alternation.

@@ -1,11 +1,10 @@
 # LEARNINGS-START
-# Reviewed 2026-12-13. 60 mature Shorts (median 1012 views). 7 mature LONG (100/41/36/21/20/15/5, median 21; 2 young): HINT band only, no group big enough to compare.
-# WORKING RULE (carried, re-test): everyday body/tech 'Why do you/we...' Shorts beat space-event, person-story and teaser Shorts. Prefer the first kind.
-# HINT: Body Facts tag vs untagged: median views 1007 (n=28) vs 1013 (n=32), same. Tag does not help or hurt views; keep it for series feel only.
-# HINT: 3 tagged Shorts got near-zero views (Bruises #22: 1, Nostril #29: 2, Jolt Awake #21: 5) vs typical 1000: check if they were throttled or mis-set; do not infer topic cause.
-# HINT (long, n=7): all long videos weak (median 21 views, avg view 2 to 32 pct); battery best. Newest long videos (plane 5, microwave 19, heat pump 26) not better. Topic demand, not length, is the limit.
-# Comments (15 in 30 days): no repeated theme, no factual correction. 'Claude style' x2 is style, ignored per style lock. One mixed comment: foot asleep 'so it is blood flow' (nerve compression, video is right).
-# LEARNINGS-END
+# Reviewed 2026-12-20. 44+ mature Shorts (median 980 views). LONG: under 12 mature, HINT band only, no comparable groups.
+# WORKING RULE (carried, re-test): everyday 'Why do you/does X look like that' body and tech Shorts (median ~1050) beat origin/person-story Shorts (median ~500, n 9 vs 9). Prefer the first kind.
+# HINT: Body Facts tag vs untagged: median 995 (n=24) vs 810 (n=20), gap under 2x and driven by story Shorts; tag neither helps nor hurts. Keep for series feel.
+# HINT: Bruises #22 was uploaded twice (1173 views vs 1); #21 and #29 got 5 and 3 views. Do not re-upload the same title; no topic cause inferred.
+# HINT (long): all weak (this window 6 to 58 views, 2 to 27 pct viewed); heat pump best. Topic demand, not length, is the limit.
+# Comments (about 10 in 30 days): no repeated theme, no factual correction. 'Made with Claude' is style, ignored per style lock.
 # LEARNINGS-END
 # TOPIC GUIDANCE (set by the owner, applies to Silicon Empire Shorts and long videos): scenario topics are welcome in addition to explainers and facts: "What if...?", "What would happen if...?", "Imagine this happened" and "Imagine this never happened" (science, space, body, tech, nature, history, economics).
 # Rules for scenario topics: ground them in real research (physics, biology, documented history, published models or expert estimates) from pages you actually opened; say clearly that it is a thought experiment and name whose estimates you use; no invented numbers, no conspiracy or fringe claims, no politics, no real tragedies with victims, no blaming real people; for "imagine it never happened" history keep to documented technology, science and economics, never real-person speculation.
