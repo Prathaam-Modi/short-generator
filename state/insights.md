@@ -1,32 +1,32 @@
-INSIGHTS, reviewed 2026-12-20 (Analytics available; long-video retention curves and click-through skipped: long videos have under 60 views, too little to read)
+INSIGHTS, reviewed 2026-12-27 (Analytics worked for Silicon Empire; retention curves and click-through skipped: long videos have under 60 views, too little to read. Analytics not queried for the other two channels, public numbers used)
 
-SILICON EMPIRE SHORTS: 44+ mature in the Nov 19 to Dec 17 window (median 980 views). Dec 13-19: 11 Shorts, 8201 views (14 last week).
-Top: Knuckles #19 1339 (71 pct); Side Stitch #18 1335; Ears Pop #20 1259 (59); 555 numbers 1203 (68); Bruises #22 1173.
-Best retention: bicycle wind tunnel 128 pct, Nose Run #25 108, Funny Bone #23 81, Wi-Fi 74, QR codes 88.
-Bottom: Bruises #22 duplicate upload 1 view, Nostril #29 3, Jolt Awake #21 5, First Scanned 85, F and J bumps 101, Touchscreen 223.
-- WORKING RULE (carried, re-test): everyday 'Why do you / Why does X look like that' body and tech Shorts (about 1000 to 1100 median) beat origin and person stories (about 500 median, n 9 vs 9, all 9 of the better group beat 505).
-- HINT: Body Facts tag vs untagged: median 995 (n=24) vs 810 (n=20). Gap is under 2x and driven by the story-type untagged Shorts, so no tag effect claimed.
-- HINT: subscribe line before/after: no clear difference. Subs per 1000 views about 1.5 on both.
-- Check: Bruises #22 was uploaded twice (one got 1173, one got 1). Near-zero Shorts (#21, #29) still unexplained; check Studio.
-SILICON EMPIRE LONG: mature long videos still under 12 (HINT band at best, no group of 4 to compare). This window: tin machine 29 views (13 pct), microwave 19 (11 pct), heat pump 58 (27 pct), plane 6 (2 pct). Young: headphones 8 (43 pct), phone touchscreen 17. Avg view 1 to 3 min. Topic demand, not length, is the limit. No retention curve possible.
+SILICON EMPIRE SHORTS: 43 mature (median 975 views). Dec 20-26: 6 Shorts, 3884 views (11 the week before, 8201). No Short on Dec 21 and 25.
+Top: Wi-Fi 1147 (not tagged), Funny Bone, power button; Dec 20-26: Bluetooth 1097, Blind Spot #43 1095 (64 pct), Blush #41 1066.
+Best retention: bicycle wind tunnel 128 pct, fingerprints #40 98, QR codes 88, first digital camera teaser 80 (83 views).
+Bottom: Bruises #22 duplicate 1, Nostril #29 3, Jolt Awake #21 5, First Scanned 85, camera teaser 83, F and J bumps 101, Reading In Cars #42 153.
+- WORKING RULE (carried, re-test): everyday 'Why do you / Why does X' body and tech Shorts (median about 1000) beat origin and person stories (about 500). Dec 20-26 fits: 3 everyday hits near 1000 plus 1 story hit (Bluetooth), 3 weak ones (teaser 83, Cars 153, Asparagus 390 on day 1).
+- HINT: Body Facts tag vs untagged: median 975 (n=22) vs 975 (n=21). No tag effect.
+- HINT: teasers (4 of them: river 245, plane 686, touchscreen 261, camera 83) all below the median; no sign they lift the long video (touchscreen long 41 views, headphones 8, camera long 12).
+- Odd: Reading In Cars #42 got 153 while similar everyday titles hit 1000. Some Shorts get about 1000 and others 100 to 400 with the same style; YouTube push is uneven, no cause claimed.
+SILICON EMPIRE LONG: 5 mature (plane 6, microwave 19, heat pump 58, headphones 8, touchscreen 41): under 6, NO conclusions. Average view 2 to 3 min (28 to 42 pct) on the better ones, 7 to 11 pct on plane and microwave. Camera long (Dec 21, 6 days) 12 views, 33 pct, young. Heat pump and touchscreen hold best (everyday objects). No retention curve possible.
 
-MUSIC (Dimo) SHORTS: 20 mature in window, median 803 views. Dec 13-16: 2 Shorts, 1016 views. No Short since Dec 16 (check the daily task). 1h19 DJ set (not a system Short) 617 views, 3 emoji comments.
-Top: Mix sounds huge until a club 1474; Turntable 1326; 440 Hz 1311; 80s drum sound 1255; muddy mix 1169. Bottom: EQ cut vs boost 149, sidechain 207, techno name 234, reference mix 238, master 0 dB 277.
-- HINT (n=20): 'Why does your mix/bass/club...' club and gear stories beat pure how-to lessons (sidechain, EQ). Not enough per group for a rule.
+MUSIC (Dimo) SHORTS: 15 mature on channel (median 835). Dec 20-26: 2 visible Shorts (vinyl 602, mix better loud 1247). 5 Shorts logged Dec 24-26 plus Dec 15, 18, 19 were throttled by Zapier and emailed for manual upload, so they are not on the channel: check your email.
+Top: club mono 1474, turntable 1326, 80s drum 1258, better loud 1247, muddy 1171, DJ phrasing 1166. Bottom: EQ cut 149, techno name 235, reference 238, master clips 283.
+- HINT (n=15): club, gear and 'why does your mix sound...' stories beat plain lessons (EQ, master clips, reference). Groups too small for a rule.
+- Own-music CTA: Silence drop 739 and better loud 1247 used it; too few to claim anything.
 
-RUPEE ROOTS SHORTS: about 34 mature, median 35 views, tiny. Dec 13-19: 3 Shorts, 200 views (4 days with no Short: Dec 15, 16, 18, 19).
-Top: Indian coin cost 191, generics medicines 188 (118 pct), remittances 158, exports 152, phones 132. Bottom: credit report 7, DWhtE paint packets 9 (young), oil imports 11, 100 Rs buys less 34.
-- HINT (n 10 vs 8): India-in-the-world trade and coin facts (median about 113) beat personal-finance how-it-works (median about 27).
-RUPEE ROOTS LONG: 5 mature (12/7/2/1/1 views), below 6, numbers only. Newest dabbawala video is young (0 views). Disclaimer present on all 41 videos.
+RUPEE ROOTS SHORTS: 35 mature, median 36 views, tiny. Dec 20-26: 2 Shorts (torn note 226, diamonds 35), 261 views; missed Dec 21, 22, 24, 25.
+Top: torn note 226, coin cost 191, generics 188, remittances 158, phones 134. Bottom: credit report 7, paint packets 9, repo/EMI 19, bicycles 21.
+- HINT (n 10 vs 8, carried): India-in-the-world and coin/note facts (median about 113) beat personal-finance how-it-works (median about 27). Torn note (RBI rule, concrete rupee value) fits the winners.
+RUPEE ROOTS LONG: 5 mature (trade gap 1, dabbawalas 0, Rs 5 packet 1, UPI 12, bank gap 7): below 6, numbers only; printing money long (Dec 26) is young (0). Disclaimer present on all 43 videos. No stock or fund advice requests.
 
-COMMENTS (10 threads read, 16 comments in 30 days across channels): no repeated theme, no factual correction, no stock or fund advice requests on Rupee Roots (no comments there). Singles: 'is this made with Claude' (style, ignored), 'AI slop' (count only), 'could you play it' (music, needs own audio, not allowed), jokes and emoji, one unrelated comment about a Roblox animator (spam, count only), a personal anecdote on knuckles, one on deja vu.
+COMMENTS (7 threads read, 8 comments in 30 days with views of any, none new on Rupee Roots): no repeated theme, no factual correction. Singles: deja vu personal anecdote, a Roblox joke (spam, count only), two nonsense letters ('A', 'A j'), music 'could you play it' (needs own audio, not allowed). Praise: none specific.
 
 TRANSFERABLE IDEAS (UNTESTED on target):
-- SE to Rupee Roots: second-person 'Why do you / Why do we still...' everyday titles beat story titles on SE (WORKING RULE there). Test: 5 Rupee Roots Shorts with an everyday money habit title ('Why do shops price at Rs 99?') vs the median of 35. SEBI-safe wording unchanged.
-- Rupee Roots to others: none, below HINT strength.
+- SE to Rupee Roots (carried, still untried): everyday 'Why do you/we...' money-habit titles; SE WORKING RULE, median 1000 vs 500. Test: 5 Rupee Roots Shorts, compare to median 36. SEBI-safe wording unchanged.
+- Music to SE: none (music only at HINT, 15 videos).
 
 WHAT TO TRY NEXT
-1. SE: keep leading with everyday 'Why do you' Shorts, fewer origin and person stories; fix the duplicate-upload risk (Bruises #22).
-2. Rupee Roots: restore the daily Short (4 missed days) and lean to trade and coin facts.
-3. Music: restore the daily Short; favour 'Why your mix...' club and gear stories over sidechain and EQ lessons.
-4. Long videos: still weak on all channels; consider more everyday-curiosity long topics, thumbnails A/B in Studio.
+1. SE: keep 'Why do you' Shorts; teasers have not lifted the long videos, so make at most 1 teaser per long as a test, not a habit; relatable everyday-object topics for long videos.
+2. Rupee Roots: restore the daily Short (4 missed days), lean to coin, note and trade facts with a concrete rupee number.
+3. Music: fix the Zapier upload throttle so Shorts actually reach the channel (5 are stuck); keep gear and club stories.

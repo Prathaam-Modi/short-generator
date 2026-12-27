@@ -1,10 +1,11 @@
 # LEARNINGS-START
-# Reviewed 2026-12-20. 44+ mature Shorts (median 980 views). LONG: under 12 mature, HINT band only, no comparable groups.
-# WORKING RULE (carried, re-test): everyday 'Why do you/does X look like that' body and tech Shorts (median ~1050) beat origin/person-story Shorts (median ~500, n 9 vs 9). Prefer the first kind.
-# HINT: Body Facts tag vs untagged: median 995 (n=24) vs 810 (n=20), gap under 2x and driven by story Shorts; tag neither helps nor hurts. Keep for series feel.
-# HINT: Bruises #22 was uploaded twice (1173 views vs 1); #21 and #29 got 5 and 3 views. Do not re-upload the same title; no topic cause inferred.
-# HINT (long): all weak (this window 6 to 58 views, 2 to 27 pct viewed); heat pump best. Topic demand, not length, is the limit.
-# Comments (about 10 in 30 days): no repeated theme, no factual correction. 'Made with Claude' is style, ignored per style lock.
+# Reviewed 2026-12-27. 43 mature Shorts (median 975 views). LONG: 5 mature, under 6, numbers only.
+# WORKING RULE (carried, re-test): everyday 'Why do you/does X look like that' body and tech Shorts (median ~1000) beat origin/person-story Shorts (median ~500, n 9 vs 9). Prefer the first kind.
+# HINT: Body Facts tag vs untagged: median 975 (n=22) vs 975 (n=21). No tag effect; keep for series feel.
+# HINT: 4 teaser Shorts (83 to 686 views) all below the median and no visible lift for their long video. Max one teaser per long, as a test.
+# HINT (long): all weak (6 to 58 views, 28 to 42 pct viewed at best); everyday objects (heat pump, touchscreen) hold best.
+# Do not re-upload the same title (Bruises #22 dup). Reading In Cars #42 got only 153 despite an everyday title: push is uneven.
+# Comments: no repeated theme, no factual correction. 'Made with Claude' is style, ignored per style lock.
 # LEARNINGS-END
 # TOPIC GUIDANCE (set by the owner, applies to Silicon Empire Shorts and long videos): scenario topics are welcome in addition to explainers and facts: "What if...?", "What would happen if...?", "Imagine this happened" and "Imagine this never happened" (science, space, body, tech, nature, history, economics).
 # Rules for scenario topics: ground them in real research (physics, biology, documented history, published models or expert estimates) from pages you actually opened; say clearly that it is a thought experiment and name whose estimates you use; no invented numbers, no conspiracy or fringe claims, no politics, no real tragedies with victims, no blaming real people; for "imagine it never happened" history keep to documented technology, science and economics, never real-person speculation.

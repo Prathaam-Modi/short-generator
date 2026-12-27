@@ -1,10 +1,10 @@
 # LEARNINGS-START
 # DAILY SHORT RULE (overrides step 0 of the daily routine): one Short MUST go out every day. The 'public video in the last 20 hours' check counts ONLY Shorts (duration under 60 s or title ending #shorts). Long videos NEVER block the daily Short. Still never more than one Short per run/day.
-# Reviewed 2026-12-20. About 34 mature Shorts (median 35 views), 5 mature LONG (12/7/2/1/1): HINT band for Shorts, NO long findings. Views tiny, learn little yet.
-# HINT (n 10 vs 8): India-in-the-world trade and coin facts (median ~113: coin cost 191, generics 188, remittances 158) beat personal-finance how-it-works (median ~27: credit report 7, EMI 19, bank safe 27).
-# Weakest: credit report 7, oil imports 11, repo/EMI 19. Only 3 Shorts Dec 13-19 (200 views): missed Dec 15, 16, 18, 19, keep the daily Short.
-# TRY (idea from Silicon Empire, untested here): 5 Shorts with an everyday 'Why do you/we...' money-habit title, compare to median 35; keep SEBI-safe wording.
-# Disclaimer present on all 41 videos. Comments: none. No factual corrections, no stock/fund advice requests.
+# Reviewed 2026-12-27. 35 mature Shorts (median 36 views), 5 mature LONG (all under 13 views): HINT band for Shorts, NO long findings. Views tiny.
+# HINT (n 10 vs 8): India-in-the-world trade and coin/note facts (median ~113: torn note 226, coin cost 191, generics 188) beat personal-finance how-it-works (median ~27: credit report 7, EMI 19, bank safe 27).
+# Only 2 Shorts Dec 20-26 (261 views): missed Dec 21, 22, 24, 25. Keep the daily Short.
+# TRY (idea from Silicon Empire, untested here): 5 Shorts with an everyday 'Why do you/we...' money-habit title, compare to median 36; keep SEBI-safe wording.
+# Disclaimer present on all 43 videos. Comments: none. No factual corrections, no stock/fund advice requests.
 # LEARNINGS-END
 # RUPEE ROOTS: channel rules, topics, style lock (read by every Rupee Roots task)
 # Channel: Rupee Roots, @rupeerootsin, YouTube channel UCUnkyOFdEQw97nmgZWOHHlw. Zapier YouTube connection id 0221b7ca-c393-80dc-80d1-b671c7c274b2 (ONLY this one; never upload to the Silicon Empire or Dimo connections).
